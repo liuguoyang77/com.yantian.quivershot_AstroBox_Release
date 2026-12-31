@@ -1,0 +1,192 @@
+{
+  "item": {
+    "id": "com.yantian.quivershot",
+    "restype": "quick_app",
+    "name": "箭矢求生",
+    "description": "像素风生存射击小游戏：移动走位、自动射击、清理波次敌人，拾取经验并选择强化构筑，挑战更高波次与最终结算。离线单机，不联网、无广告、无内购。启动时显示可选的加群提示，可直接跳过继续游戏，不影响任何功能；输入提示码仅用于关闭后续提醒。",
+    "preview": [
+      "preview1.png",
+      "preview2.png",
+      "preview3.png",
+      "preview4.png",
+      "preview5.png"
+    ],
+    "icon": "icon.png",
+    "cover": "cover.png",
+    "author": [
+      {
+        "name": "yantian",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb9": {
+      "version": "1.0.13",
+      "versionCode": 18,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.0.13",
+          "content": "《箭矢求生》V1.0.13 更新：\n1. 修复隐形触控层遮挡标题页按钮、按钮全部点不动的问题\n2. 标题页按钮与信息在短屏内不再叠压\n3. 删除新手引导\n4. 长文本行高与滚动容器补齐"
+        }
+      ]
+    },
+    "xmb9p": {
+      "version": "1.0.13",
+      "versionCode": 18,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.0.13",
+          "content": "《箭矢求生》V1.0.13 更新：\n1. 修复隐形触控层遮挡标题页按钮、按钮全部点不动的问题\n2. 标题页按钮与信息在短屏内不再叠压\n3. 删除新手引导\n4. 长文本行高与滚动容器补齐"
+        }
+      ]
+    },
+    "xmb10": {
+      "version": "1.0.13",
+      "versionCode": 18,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.0.13",
+          "content": "《箭矢求生》V1.0.13 更新：\n1. 修复隐形触控层遮挡标题页按钮、按钮全部点不动的问题\n2. 标题页按钮与信息在短屏内不再叠压\n3. 删除新手引导\n4. 长文本行高与滚动容器补齐"
+        }
+      ]
+    },
+    "xmb10nfc": {
+      "version": "1.0.13",
+      "versionCode": 18,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.0.13",
+          "content": "《箭矢求生》V1.0.13 更新：\n1. 修复隐形触控层遮挡标题页按钮、按钮全部点不动的问题\n2. 标题页按钮与信息在短屏内不再叠压\n3. 删除新手引导\n4. 长文本行高与滚动容器补齐"
+        }
+      ]
+    },
+    "xmb10p": {
+      "version": "1.0.13",
+      "versionCode": 18,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.0.13",
+          "content": "《箭矢求生》V1.0.13 更新：\n1. 修复隐形触控层遮挡标题页按钮、按钮全部点不动的问题\n2. 标题页按钮与信息在短屏内不再叠压\n3. 删除新手引导\n4. 长文本行高与滚动容器补齐"
+        }
+      ]
+    },
+    "xmb11": {
+      "version": "1.0.13",
+      "versionCode": 18,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.0.13",
+          "content": "《箭矢求生》V1.0.13 更新：\n1. 修复隐形触控层遮挡标题页按钮、按钮全部点不动的问题\n2. 标题页按钮与信息在短屏内不再叠压\n3. 删除新手引导\n4. 长文本行高与滚动容器补齐"
+        }
+      ]
+    },
+    "xmb11nfc": {
+      "version": "1.0.13",
+      "versionCode": 18,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.0.13",
+          "content": "《箭矢求生》V1.0.13 更新：\n1. 修复隐形触控层遮挡标题页按钮、按钮全部点不动的问题\n2. 标题页按钮与信息在短屏内不再叠压\n3. 删除新手引导\n4. 长文本行高与滚动容器补齐"
+        }
+      ]
+    },
+    "xmws3": {
+      "version": "1.0.13",
+      "versionCode": 18,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.0.13",
+          "content": "《箭矢求生》V1.0.13 更新：\n1. 修复隐形触控层遮挡标题页按钮、按钮全部点不动的问题\n2. 标题页按钮与信息在短屏内不再叠压\n3. 删除新手引导\n4. 长文本行高与滚动容器补齐"
+        }
+      ]
+    },
+    "xmws4": {
+      "version": "1.0.13",
+      "versionCode": 18,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.0.13",
+          "content": "《箭矢求生》V1.0.13 更新：\n1. 修复隐形触控层遮挡标题页按钮、按钮全部点不动的问题\n2. 标题页按钮与信息在短屏内不再叠压\n3. 删除新手引导\n4. 长文本行高与滚动容器补齐"
+        }
+      ]
+    },
+    "xmws4xring": {
+      "version": "1.0.13",
+      "versionCode": 18,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.0.13",
+          "content": "《箭矢求生》V1.0.13 更新：\n1. 修复隐形触控层遮挡标题页按钮、按钮全部点不动的问题\n2. 标题页按钮与信息在短屏内不再叠压\n3. 删除新手引导\n4. 长文本行高与滚动容器补齐"
+        }
+      ]
+    },
+    "xmws441": {
+      "version": "1.0.13",
+      "versionCode": 18,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.0.13",
+          "content": "《箭矢求生》V1.0.13 更新：\n1. 修复隐形触控层遮挡标题页按钮、按钮全部点不动的问题\n2. 标题页按钮与信息在短屏内不再叠压\n3. 删除新手引导\n4. 长文本行高与滚动容器补齐"
+        }
+      ]
+    },
+    "xmws5": {
+      "version": "1.0.13",
+      "versionCode": 18,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.0.13",
+          "content": "《箭矢求生》V1.0.13 更新：\n1. 修复隐形触控层遮挡标题页按钮、按钮全部点不动的问题\n2. 标题页按钮与信息在短屏内不再叠压\n3. 删除新手引导\n4. 长文本行高与滚动容器补齐"
+        }
+      ]
+    },
+    "xmrw5": {
+      "version": "1.0.13",
+      "versionCode": 18,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.0.13",
+          "content": "《箭矢求生》V1.0.13 更新：\n1. 修复隐形触控层遮挡标题页按钮、按钮全部点不动的问题\n2. 标题页按钮与信息在短屏内不再叠压\n3. 删除新手引导\n4. 长文本行高与滚动容器补齐"
+        }
+      ]
+    },
+    "xmrw5xring": {
+      "version": "1.0.13",
+      "versionCode": 18,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.0.13",
+          "content": "《箭矢求生》V1.0.13 更新：\n1. 修复隐形触控层遮挡标题页按钮、按钮全部点不动的问题\n2. 标题页按钮与信息在短屏内不再叠压\n3. 删除新手引导\n4. 长文本行高与滚动容器补齐"
+        }
+      ]
+    },
+    "xmrw6": {
+      "version": "1.0.13",
+      "versionCode": 18,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.0.13",
+          "content": "《箭矢求生》V1.0.13 更新：\n1. 修复隐形触控层遮挡标题页按钮、按钮全部点不动的问题\n2. 标题页按钮与信息在短屏内不再叠压\n3. 删除新手引导\n4. 长文本行高与滚动容器补齐"
+        }
+      ]
+    }
+  },
+  "ext": {}
+}
